@@ -1,0 +1,12 @@
+=== OpenMP t-SNE Gradient (threads=12): ../data/k49_norm_10NN (n=38547, nnz=618158, u=10, theta=0.5, leaf_cap=16) ===
+Timings (s):
+  1. Compute P (bisect + sym): 0.045953 s
+  2. Attractive forces (Fattr): 0.007997 s
+  3-5. Direct O(n^2) Frep, Z:  0.318356 s
+  Total compute time:          0.372383 s
+
+Verification vs reference:
+  Z:     computed = 74131996.99, ref = 74125562.42, rel_err = 8.681e-05
+  beta:  max_rel_err = 1.782e-05
+  Fattr: max_rel_err = 2.670e-05
+  Frep:  max_rel_err = 1.177e-04
